@@ -1,0 +1,16 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "title": "Cloud Workshop 2026",
+      "date": "2026-02-10",
+      "location": "Brussels"
+    },
+    {
+      "id": 2,
+      "title": "DevOps Meetup",
+      "date": "2026-03-15",
+      "location": "Liège"
+    }
+  ]
+}

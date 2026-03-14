@@ -1,0 +1,7 @@
+news:
+  - id: 1
+    title: "Platform launched"
+    category: "announcement"
+  - id: 2
+    title: "AKS deployment planned"
+    category: "infrastructure"
